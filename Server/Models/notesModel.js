@@ -1,4 +1,6 @@
 import mongoose from "mongoose";
+import React from "react";
+
 
 const notesSchema = mongoose.Schema({
     title: {
