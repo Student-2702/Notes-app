@@ -75,10 +75,10 @@ export const getNotes = async (req, res) => {
             query.tags = { $regex: tag, $options: "i" };
         }
 
-       
+
         let notes = await Note.find(query);
 
-      
+
         if (sort === "latest") {
             notes.sort((a, b) => b.updatedAt - a.updatedAt);
         } else if (sort === "oldest") {
